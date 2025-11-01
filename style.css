@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Electrolize&family=Parkinsans:wght@300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: antiquewhite;
+  font-family: "Electrolize", sans-serif;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  height: 65px;
+  background-color: black;
+  color: white;
+}
+nav ul li {
+  padding: 0px 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  font-weight: bolder;
+  font: size 13rem;
+}
+.brand img {
+  width: 44px;
+  padding: 0px 8px;
+}
+.Bottom {
+  bottom: 0;
+  height: 130px;
+  background-color: black;
+  color: white;
+  position: sticky;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  font-size: 22px;
+  margin-top: 10px;
+}
+.Bottom input {
+color: green;
+}
+.icons i {
+  cursor: pointer;
+}
+.icons i:hover {
+color: green;
+}
+.container {
+  min-height: 64vh;
+  background-color: black;
+  color: white;
+  display: flex;
+  font-family: "Parkinsans", sans-serif;
+  margin: 23px auto;
+  width: 70%;
+  padding: 24px;
+  border-radius: 20px;
+}
+#myProgressBar {
+  width: 80vw;
+  text-align: center;
+  cursor: pointer;
+}
+.songItem {
+  height: 50px;
+  display: flex;
+  background-color: white;
+  width: 350px;
+  color: black;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+  border-radius: 30px;
+  font-size: small;
+}
+.songItem img {
+  width: 43px;
+  margin: 0 13px;
+  border-radius: 30px;
+}
+.timestamp {
+  margin: 23px;
+    position: relative;
+  top: 9px;
+}
+.songplay {
+  cursor: pointer;
+  position: relative;
+  bottom: 10px;
+}
+.songplay:hover {
+color: green;
+}
+
+
+.songInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+#gif {
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.timeInfo {
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 4px;
+  font-family: monospace;
+}
+.songtitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  max-width: 700px;
+  word-break: break-word;
+  overflow: hidden;
+}
+
+.songtitle span {
+  color: white;
+  font-size: 15px;
+}
+.timeDisplay {
+  color: white;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 5px;
+  font-family: monospace;
+}
+
